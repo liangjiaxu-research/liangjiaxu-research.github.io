@@ -25,6 +25,7 @@ author:
   # Biographic information
   avatar           : "jiaxu_profile.jpg"
   name             : "Jiaxu Liang"
+  name_zh          : "梁家旭"   # 仅显示在 About me 侧栏姓名后
   pronouns         : # example: "she/her"  
   bio              : "Postdoctoral Researcher"
   location         : "Frankfurt, Germany"
